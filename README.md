@@ -5,6 +5,14 @@ A robot that climbs vertically through HVAC ductwork — adapting to pipe diamet
 🥇 **WRO India National Championship 2022** — Gold, Noida
 🥈 **WRO International Final, Dortmund, Germany 2022** — Silver (participation), placed **7th of 8** in Future Innovators Junior
 
+## Where this started
+
+This wasn't a competition brief first — it was a conversation. Our school janitor was frustrated about residual debris clogging the ducts he couldn't reach, and that conversation is what we actually built toward. The WRO theme ("My Robot My Friend") gave the project a stage; the janitor gave it a reason.
+
+That mattered more than it sounds, because WRO judges don't just score whether the thing drives — they probe *why it should exist*. We'd gone and interviewed sanitation workers in Mumbai about what duct access actually cost them in time and health risk, and that research is what we leaned on when judges pushed on socio-economic impact, not just engineering specs.
+
+The best version of that feedback loop came after the competition, not during it. Teaching robotics basics at a municipal school in Mumbai, a group of students — including one, Malti, whose parents work in sanitation — heard how the HVAC bot worked and immediately asked whether it could be adapted to clean the underground sewers their parents dealt with by hand. That request reframed what the project was for: not a scored robot, but a template for "whatever dirty, hard-to-reach access problem is in front of you." It's the reason the design docs below spend as much time on *why this geometry* as on *how it climbs*.
+
 ## The problem
 
 The average home HVAC duct collects ~20kg of dust a year, raising the risk of airborne disease and a measurable drop in air quality — yet duct cleaning is manual, labour-intensive, and requires shutting a facility down (a full day for an average hospital). ElectroMate is a labour-free robot that navigates the duct network itself, including the hardest-to-reach transition sections, and reports back over a live wireless camera feed.
